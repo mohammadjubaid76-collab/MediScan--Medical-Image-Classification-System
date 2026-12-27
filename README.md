@@ -1,95 +1,175 @@
 # 🩺 MediScan — Medical Image Classification System
 
-[![Python 3.11+](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red.svg)](https://pytorch.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B.svg)](https://streamlit.io/)
-[![MLflow](https://img.shields.io/badge/MLflow-Tracking-blue.svg)](https://mlflow.org/)
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.11%2B-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.11%2B-blue?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c?style=for-the-badge\&logo=pytorch\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Streamlit-App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-App-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MLflow-Tracking-blue?style=for-the-badge&logo=mlflow&logoColor=white](https://img.shields.io/badge/MLflow-Tracking-blue?style=for-the-badge\&logo=mlflow\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/License-MIT-green?style=for-the-badge](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)" /> \</p>
 
-MediScan is a complete end-to-end Machine Learning / Deep Learning system for medical image classification (Chest X-Ray / Skin Lesions) featuring transfer learning with **ResNet50** and **EfficientNet-B0**, comprehensive model evaluation, **Grad-CAM explainability heatmaps**, **MLflow experiment tracking**, and a feature-packed Streamlit web application.
+MediScan is an end-to-end Machine Learning and Deep Learning system for medical image classification (Chest X-Ray / Skin Lesions). It features transfer learning using **ResNet50** and **EfficientNet-B0**, comprehensive model evaluation, **Grad-CAM explainability heatmaps**, **MLflow experiment tracking**, and an interactive Streamlit web application.
 
-Designed for a **15-Day Machine Learning Internship Project**.
+Designed as a **15-Day Machine Learning Internship Project**.
 
 ---
 
 ## 🌟 Key Features
 
-1. **Dual Deep Learning Architectures:** Pre-trained ResNet50 & EfficientNet-B0 with custom classification heads.
-2. **Grad-CAM Visual Explainability:** Heatmap overlays showing image regions influencing predictions.
-3. **8+ Page Streamlit Web Application:**
-   - **Dashboard:** Overview stats, model accuracy, and workflow pipeline.
-   - **Classification:** Single image upload (PNG, JPG, DICOM support) with real-time prediction and Grad-CAM overlay.
-   - **Batch Prediction:** Upload multiple images and download results as CSV.
-   - **Model Performance:** Confusion Matrix, ROC-AUC curves, precision, recall, and F1 scores.
-   - **Model Comparison:** ResNet50 vs EfficientNet-B0 side-by-side comparison.
-   - **Explainable AI:** Dedicated Grad-CAM visual gallery.
-   - **Experiment History:** MLflow hyperparameter tracking logs.
-   - **Failure Analysis:** Diagnostic breakdown of misclassified cases.
-   - **Model Card & Ethics:** Comprehensive technical documentation & clinical disclaimer.
-4. **Complete ML Pipeline:** Data loading, data augmentation, PyTorch Dataset/DataLoader, learning-rate scheduler, early stopping, and saved checkpoints.
+1. **Dual Deep Learning Architectures:** Pre-trained ResNet50 and EfficientNet-B0 with custom classification heads.
+2. **Grad-CAM Visual Explainability:** Heatmap overlays highlighting image regions influencing model predictions.
+3. **Interactive Streamlit Web Application:**
+   - **Dashboard:** Overview statistics, model accuracy, and workflow pipeline.
+   - **Classification:** Single image upload (PNG, JPG, DICOM) with prediction and Grad-CAM visualization.
+   - **Batch Prediction:** Upload multiple images and download prediction results as CSV.
+   - **Model Performance:** Confusion matrix, ROC-AUC curves, precision, recall, and F1-score.
+   - **Model Comparison:** ResNet50 vs EfficientNet-B0 comparison.
+   - **Explainable AI:** Dedicated Grad-CAM visualization gallery.
+   - **Experiment History:** MLflow hyperparameter and experiment tracking.
+   - **Failure Analysis:** Analysis of misclassified cases.
+   - **Model Card & Ethics:** Technical documentation and clinical disclaimer.
+4. **Complete ML Pipeline:** Data loading, preprocessing, augmentation, PyTorch Dataset/DataLoader, learning-rate scheduling, early stopping, and model checkpoints.
+
+---
+
+## 🛠️ Tech Stack
+
+| Category             | Technologies              |
+| -------------------- | ------------------------- |
+| Programming Language | Python 3.11+              |
+| Deep Learning        | PyTorch                   |
+| Pre-trained Models   | ResNet50, EfficientNet-B0 |
+| Web Framework        | Streamlit                 |
+| Explainable AI       | Grad-CAM                  |
+| Experiment Tracking  | MLflow                    |
+| Image Processing     | PIL, OpenCV, DICOM tools  |
+| Data Handling        | NumPy, Pandas             |
+| Evaluation           | Scikit-learn, Matplotlib  |
+| Version Control      | Git, GitHub               |
 
 ---
 
 ## 📁 Folder Structure
 
-```
+```text
 mediscan/
 ├── app/
-│   ├── app.py                      # Multi-page Streamlit entrypoint
-│   ├── pages/                      # 8 individual page modules
-│   └── components/                 # Reusable UI styles & sidebar components
+│   ├── app.py
+│   ├── pages/
+│   └── components/
 ├── src/
-│   ├── dataset.py                  # PyTorch Dataset class
-│   ├── preprocessing.py            # Image & DICOM processing
-│   ├── augmentation.py             # Conservative medical augmentations
-│   ├── model.py                    # ResNet50 & EfficientNet PyTorch modules
-│   ├── train.py                    # Training script with MLflow logging
-│   ├── evaluate.py                 # Evaluation metrics & curve generation
-│   ├── predict.py                  # Inference pipeline
-│   ├── gradcam.py                  # PyTorch Grad-CAM visualizer
-│   └── utils.py                    # Data generation & setup helpers
+│   ├── dataset.py
+│   ├── preprocessing.py
+│   ├── augmentation.py
+│   ├── model.py
+│   ├── train.py
+│   ├── evaluate.py
+│   ├── predict.py
+│   ├── gradcam.py
+│   └── utils.py
 ├── models/
 │   ├── best_resnet50.pt
 │   └── best_efficientnet.pt
-├── outputs/                        # Evaluation plots & Grad-CAM samples
+├── outputs/
 ├── requirements.txt
 ├── README.md
-└── model_card.md
+├── model_card.md
+└── LICENSE
 ```
 
 ---
 
 ## 🚀 Quick Start Guide
 
-### 1. Installation
-Clone the repository and install requirements:
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/soham10667/MediScan-Medical-Image-Classification-System.git
+cd MediScan-Medical-Image-Classification-System
+```
+
+### 2. Install Dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
 
-### 2. Generate Demo Data & Model Weights
-Run the initialization utility to set up sample data, evaluation metrics, and PyTorch model checkpoints:
+### 3. Generate Demo Data & Model Weights
+
 ```bash
 python src/utils.py
 ```
 
-### 3. Run Web Application
-Launch the Streamlit web application:
+### 4. Run the Web Application
+
 ```bash
 streamlit run app/app.py
 ```
+
+Open the local URL displayed in your terminal to access MediScan.
 
 ---
 
 ## 🏋️ Model Training
 
-To train the ResNet50 or EfficientNet-B0 models on your dataset:
+Train the ResNet50 or EfficientNet-B0 models using your medical image dataset:
+
 ```bash
 python src/train.py
 ```
-This logs hyperparameters, epoch losses, accuracy, and model artifacts directly into MLflow (`mlruns/`).
+
+The training pipeline supports:
+
+- Model training and validation
+- Hyperparameter configuration
+- Epoch-wise loss and accuracy tracking
+- Learning-rate scheduling
+- Early stopping
+- Model checkpoint saving
+- MLflow experiment logging
+
+Training experiments and model artifacts are logged in the `mlruns/` directory.
+
+---
+
+## 📊 Model Evaluation
+
+MediScan supports multiple evaluation metrics:
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- Confusion Matrix
+- ROC-AUC Curve
+
+These metrics help compare model performance and understand classification results.
+
+---
+
+## 🔍 Explainable AI — Grad-CAM
+
+Grad-CAM provides visual explanations by generating heatmaps that highlight image regions influencing the model's predictions.
+
+This helps users better understand the model's decision-making process.
 
 ---
 
 ## ⚠️ Clinical Disclaimer
 
-MediScan is an educational and research prototype. The system is NOT a medical device and must NOT be used for clinical diagnosis or decision-making.
+MediScan is an educational and research prototype. It is **NOT a medical device** and must not be used for clinical diagnosis, treatment decisions, or medical decision-making.
+
+Predictions are experimental and should not replace professional medical evaluation.
+
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License**.
+
+You are free to use, copy, modify, merge, publish, distribute, sublicense, and sell copies of the software, subject to the conditions of the MIT License.
+
+See the [LICENSE](LICENSE) file for complete license terms.
+
+---
+
+## 👨‍💻 Author
+
+**MediScan — Medical Image Classification System**
+
+Built as a Machine Learning Internship Project.
+
