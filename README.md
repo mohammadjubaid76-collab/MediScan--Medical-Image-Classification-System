@@ -1,6 +1,12 @@
 # 🩺 MediScan — Medical Image Classification System
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.11%2B-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.11%2B-blue?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c?style=for-the-badge\&logo=pytorch\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Streamlit-App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-App-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MLflow-Tracking-blue?style=for-the-badge&logo=mlflow&logoColor=white](https://img.shields.io/badge/MLflow-Tracking-blue?style=for-the-badge\&logo=mlflow\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/License-MIT-green?style=for-the-badge](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11%2B-blue?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/MLflow-Tracking-blue?style=for-the-badge&logo=mlflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
+</p>
 
 MediScan is an end-to-end Machine Learning and Deep Learning system for medical image classification (Chest X-Ray / Skin Lesions). It features transfer learning using **ResNet50** and **EfficientNet-B0**, comprehensive model evaluation, **Grad-CAM explainability heatmaps**, **MLflow experiment tracking**, and an interactive Streamlit web application.
 
